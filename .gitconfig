@@ -19,7 +19,6 @@
 [user]
 	name = Emir Turkes
 	email = eturkes@bu.edu
-	signingkey = 93D4A6829C57CA66D5935D030C68DA3A8737F182
 [merge]
 	tool = vimdiff
 	conflictstyle = diff3
